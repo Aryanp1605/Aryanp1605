@@ -1,4 +1,3 @@
-````markdown
 <div align="center">
 
 # 👋 Hey, I'm Aryan!
@@ -10,11 +9,11 @@
 <br>
 
 <a href="https://github.com/Aryanp1605">
-  <img src="https://img.shields.io/badge/GitHub-Aryanp1605-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Aryanp1605-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="mailto:aryanp1605@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br><br>
@@ -29,7 +28,7 @@
 
 Hey! I'm **Aryan**, a **2nd-year student at GCET**, currently in **Semester 3**, exploring the world of software development.
 
-I'm still at the beginning of my journey — learning different technologies, experimenting with ideas, and looking for opportunities to build things that solve real problems.
+I'm at the beginning of my journey — learning different technologies, experimenting with ideas, and looking for opportunities to build things that solve real problems.
 
 I don't have a massive portfolio *yet*.
 
@@ -49,28 +48,28 @@ I don't have a massive portfolio *yet*.
 
 <div align="center">
 
-```text
-       🌱 LEARN
-          │
-          ▼
+<pre>
+        🌱 LEARN
+           │
+           ▼
      🧪 EXPERIMENT
-          │
-          ▼
-       💻 BUILD
-          │
-          ▼
-    🤝 COLLABORATE
-          │
-          ▼
-       🚀 SHIP
-          │
-          ▼
+           │
+           ▼
+        💻 BUILD
+           │
+           ▼
+     🤝 COLLABORATE
+           │
+           ▼
+        🚀 SHIP
+           │
+           ▼
       📈 IMPROVE
-          │
-          └───────────────↺
-````
+           │
+           └───────────────↺
+</pre>
 
-### Learn → Build → Collaborate → Ship → Improve
+<h3>Learn → Build → Collaborate → Ship → Improve</h3>
 
 </div>
 
@@ -83,25 +82,25 @@ I don't have a massive portfolio *yet*.
 ### 💻 Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript" alt="C C++ Java Python JavaScript"/>
 </p>
 
 ### 🌐 Web Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django" alt="Web Development"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django" alt="HTML CSS React Node.js Django"/>
 </p>
 
 ### 🗄️ Databases & Backend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,firebase" alt="Databases and Backend"/>
+<img src="https://skillicons.dev/icons?i=mysql,firebase" alt="MySQL Firebase"/>
 </p>
 
 ### 🎨 Design & Other Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,photoshop,unreal" alt="Design and Tools"/>
+<img src="https://skillicons.dev/icons?i=figma,photoshop,unreal" alt="Figma Photoshop Unreal Engine"/>
 </p>
 
 > 🌱 **Note:** These are technologies I'm currently learning and exploring. I'm continuously improving rather than claiming expertise in all of them.
@@ -112,7 +111,6 @@ I don't have a massive portfolio *yet*.
 
 <table align="center">
 <tr>
-
 <td align="center" width="200">
 
 ### 🌱
@@ -152,7 +150,6 @@ Finding people to learn and build with.
 Turning ideas into working projects.
 
 </td>
-
 </tr>
 </table>
 
@@ -164,12 +161,12 @@ Turning ideas into working projects.
 
 I'm especially interested in connecting with people who enjoy:
 
-* 🏆 **Hackathons**
-* 💡 **Building interesting ideas**
-* 🤖 **Exploring new technologies**
-* 🧠 **Solving real-world problems**
-* 🤝 **Learning together**
-* 🚀 **Turning prototypes into real products**
+- 🏆 **Hackathons**
+- 💡 **Building interesting ideas**
+- 🤖 **Exploring new technologies**
+- 🧠 **Solving real-world problems**
+- 🤝 **Learning together**
+- 🚀 **Turning prototypes into real products**
 
 If you're working on a **hackathon, experiment, or interesting idea**, feel free to reach out!
 
@@ -210,15 +207,15 @@ If you're working on a **hackathon, experiment, or interesting idea**, feel free
 <div align="center">
 
 <a href="https://github.com/Aryanp1605?tab=repositories">
-  <img src="https://img.shields.io/badge/📂%20Repositories-Explore%20My%20Code-2ea44f?style=for-the-badge" alt="Repositories"/>
+<img src="https://img.shields.io/badge/📂%20Repositories-Explore%20My%20Code-2ea44f?style=for-the-badge" alt="Repositories"/>
 </a>
 
 <a href="https://github.com/Aryanp1605?tab=followers">
-  <img src="https://img.shields.io/github/followers/Aryanp1605?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/Aryanp1605?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
 </a>
 
 <a href="https://github.com/Aryanp1605?tab=stars">
-  <img src="https://img.shields.io/github/stars/Aryanp1605?style=for-the-badge&logo=github&label=Stars" alt="Stars"/>
+<img src="https://img.shields.io/github/stars/Aryanp1605?style=for-the-badge&logo=github&label=Stars" alt="Stars"/>
 </a>
 
 </div>
@@ -227,18 +224,43 @@ If you're working on a **hackathon, experiment, or interesting idea**, feel free
 
 ## 📚 What I'm Learning
 
-<div align="center">
+<table align="center">
+<tr>
+<th>Area</th>
+<th>Current Goal</th>
+</tr>
 
-|          Area          | Current Goal                                       |
-| :--------------------: | :------------------------------------------------- |
-|   💻 **Programming**   | Strengthen my programming fundamentals             |
-| 🌐 **Web Development** | Build useful and interactive applications          |
-| 🧠 **Problem Solving** | Improve logical thinking and development skills    |
-|    🏆 **Hackathons**   | Learn to build quickly and collaborate effectively |
-|     🤝 **Teamwork**    | Learn from other developers and creators           |
-|     🚀 **Projects**    | Turn ideas into real, working products             |
+<tr>
+<td align="center">💻 <strong>Programming</strong></td>
+<td>Strengthen my programming fundamentals</td>
+</tr>
 
-</div>
+<tr>
+<td align="center">🌐 <strong>Web Development</strong></td>
+<td>Build useful and interactive applications</td>
+</tr>
+
+<tr>
+<td align="center">🧠 <strong>Problem Solving</strong></td>
+<td>Improve logical thinking and development skills</td>
+</tr>
+
+<tr>
+<td align="center">🏆 <strong>Hackathons</strong></td>
+<td>Learn to build quickly and collaborate effectively</td>
+</tr>
+
+<tr>
+<td align="center">🤝 <strong>Teamwork</strong></td>
+<td>Learn from other developers and creators</td>
+</tr>
+
+<tr>
+<td align="center">🚀 <strong>Projects</strong></td>
+<td>Turn ideas into real, working products</td>
+</tr>
+
+</table>
 
 ---
 
@@ -252,13 +274,13 @@ Instead of adding random or unfinished projects just to fill this space, I'd rat
 
 ### 🔮 What's Coming
 
-* 🌐 Web applications
-* 🏆 Hackathon projects
-* 🧠 Problem-solving projects
-* 🤖 Technology experiments
-* 🛠️ Personal projects
-* 🤝 Collaborative projects
-* 🌟 Open-source contributions
+- 🌐 Web applications
+- 🏆 Hackathon projects
+- 🧠 Problem-solving projects
+- 🤖 Technology experiments
+- 🛠️ Personal projects
+- 🤝 Collaborative projects
+- 🌟 Open-source contributions
 
 **This section will grow as I build.**
 
@@ -266,7 +288,9 @@ Instead of adding random or unfinished projects just to fill this space, I'd rat
 
 ## 🗺️ My Goals
 
-```text
+<div align="center">
+
+<pre>
 2026
 │
 ├── 🌱 Strengthen programming fundamentals
@@ -280,7 +304,9 @@ Instead of adding random or unfinished projects just to fill this space, I'd rat
 ├── 🚀 Build my first meaningful projects
 │
 └── 📈 Keep improving every day
-```
+</pre>
+
+</div>
 
 ---
 
@@ -288,15 +314,19 @@ Instead of adding random or unfinished projects just to fill this space, I'd rat
 
 As my journey progresses, this profile will evolve with:
 
-```text
-📌 Projects
-📌 Hackathon Builds
-📌 Open Source Contributions
-📌 Experiments
-📌 Certifications & Achievements
-📌 Things I've Learned
-📌 Ideas Turned Into Code
-```
+<div align="center">
+
+| 📌 | Coming to this profile |
+|:---:|:---|
+| 🚀 | Projects |
+| 🏆 | Hackathon Builds |
+| 🌟 | Open Source Contributions |
+| 🧪 | Experiments |
+| 🏅 | Certifications & Achievements |
+| 📚 | Things I've Learned |
+| 💡 | Ideas Turned Into Code |
+
+</div>
 
 ### The goal?
 
@@ -314,16 +344,16 @@ As my journey progresses, this profile will evolve with:
 
 ### Want to learn together?
 
-**Let's connect! 🚀**
+## **Let's connect! 🚀**
 
 <br>
 
 <a href="mailto:aryanp1605@gmail.com">
-  <img src="https://img.shields.io/badge/📧%20Email-aryanp1605%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/📧%20Email-aryanp1605%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <a href="https://github.com/Aryanp1605">
-  <img src="https://img.shields.io/badge/🐙%20GitHub-Aryanp1605-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/🐙%20GitHub-Aryanp1605-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
@@ -339,13 +369,21 @@ As my journey progresses, this profile will evolve with:
 <br>
 
 🌱 **Learning**
+
 ↓
+
 💻 **Building**
+
 ↓
+
 ❌ **Failing**
+
 ↓
+
 📈 **Improving**
+
 ↓
+
 🚀 **Repeating**
 
 <br>
@@ -355,4 +393,3 @@ As my journey progresses, this profile will evolve with:
 ⭐ **Feel free to explore my repositories and follow along with my journey.**
 
 </div>
-```
