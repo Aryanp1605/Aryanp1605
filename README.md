@@ -1,21 +1,358 @@
-<h1 align="center">Hi 👋, I'm Aryan Patel</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+````markdown
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aryanp1605&label=Profile%20views&color=0e75b6&style=flat" alt="aryanp1605" /> </p>
+# 👋 Hey, I'm Aryan!
 
-- 🌱 I’m currently learning **many things**
+### `Student • Developer • Learner • Future Builder`
 
-- 👯 I’m looking to collaborate on **Hackathon sim**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Learning+something+new+every+day+%F0%9F%8C%B1;Building+ideas+into+projects+%F0%9F%9A%80;Exploring+Web+%26+Software+Development+%F0%9F%92%BB;Looking+for+Hackathon+Collaborators+%F0%9F%A4%9D" alt="Typing SVG" />
 
-- 🤝 I’m looking for help with **Hackathon sim**
+<br>
 
-- 📫 How to reach me **aryanp1605@gmail.com**
+<a href="https://github.com/Aryanp1605">
+  <img src="https://img.shields.io/badge/GitHub-Aryanp1605-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<a href="mailto:aryanp1605@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Aryanp1605&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+
+</div>
+
+---
+
+## 🧑‍💻 About Me
+
+Hey! I'm **Aryan**, a **2nd-year student at GCET**, currently in **Semester 3**, exploring the world of software development.
+
+I'm still at the beginning of my journey — learning different technologies, experimenting with ideas, and looking for opportunities to build things that solve real problems.
+
+I don't have a massive portfolio *yet*.
+
+**I'm building towards one. 🚀**
+
+- 🌱 Currently learning **software development & new technologies**
+- 🎓 **2nd Year • Semester 3 • GCET**
+- 🏆 Interested in **Hackathons & collaborative projects**
+- 🤝 Looking to **learn, collaborate and build**
+- 💡 Interested in turning **ideas → prototypes → real projects**
+- 🚀 Currently working towards my **first meaningful projects**
+- 📫 Reach me at **[aryanp1605@gmail.com](mailto:aryanp1605@gmail.com)**
+
+---
+
+## 🧭 My Developer Journey
+
+<div align="center">
+
+```text
+       🌱 LEARN
+          │
+          ▼
+     🧪 EXPERIMENT
+          │
+          ▼
+       💻 BUILD
+          │
+          ▼
+    🤝 COLLABORATE
+          │
+          ▼
+       🚀 SHIP
+          │
+          ▼
+      📈 IMPROVE
+          │
+          └───────────────↺
+````
+
+### Learn → Build → Collaborate → Ship → Improve
+
+</div>
+
+> **I believe the best way to learn development is to actually build.**
+
+---
+
+## 🛠️ Technologies I'm Exploring
+
+### 💻 Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript" alt="Programming Languages"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+### 🌐 Web Development
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=aryanp1605&show_icons=true&locale=en&layout=compact" alt="aryanp1605" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django" alt="Web Development"/>
+</p>
+
+### 🗄️ Databases & Backend
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,firebase" alt="Databases and Backend"/>
+</p>
+
+### 🎨 Design & Other Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,photoshop,unreal" alt="Design and Tools"/>
+</p>
+
+> 🌱 **Note:** These are technologies I'm currently learning and exploring. I'm continuously improving rather than claiming expertise in all of them.
+
+---
+
+## 🎯 Currently Focused On
+
+<table align="center">
+<tr>
+
+<td align="center" width="200">
+
+### 🌱
+
+**Learning**
+
+Exploring new technologies and development concepts.
+
+</td>
+
+<td align="center" width="200">
+
+### 🧩
+
+**Problem Solving**
+
+Learning how to approach problems creatively.
+
+</td>
+
+<td align="center" width="200">
+
+### 🤝
+
+**Collaboration**
+
+Finding people to learn and build with.
+
+</td>
+
+<td align="center" width="200">
+
+### 🚀
+
+**Building**
+
+Turning ideas into working projects.
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## 🏆 Hackathons & Collaboration
+
+### 👯 Looking to Collaborate!
+
+I'm especially interested in connecting with people who enjoy:
+
+* 🏆 **Hackathons**
+* 💡 **Building interesting ideas**
+* 🤖 **Exploring new technologies**
+* 🧠 **Solving real-world problems**
+* 🤝 **Learning together**
+* 🚀 **Turning prototypes into real products**
+
+If you're working on a **hackathon, experiment, or interesting idea**, feel free to reach out!
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aryanp1605&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=transparent" alt="Aryan's GitHub Stats"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryanp1605&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Aryan's Top Languages"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Aryanp1605&hide_border=true&theme=transparent" alt="Aryan's GitHub Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aryanp1605&theme=github-compact&hide_border=true&area=true" width="95%" alt="Aryan's Contribution Graph"/>
+
+</div>
+
+---
+
+## 📦 My GitHub at a Glance
+
+<div align="center">
+
+<a href="https://github.com/Aryanp1605?tab=repositories">
+  <img src="https://img.shields.io/badge/📂%20Repositories-Explore%20My%20Code-2ea44f?style=for-the-badge" alt="Repositories"/>
+</a>
+
+<a href="https://github.com/Aryanp1605?tab=followers">
+  <img src="https://img.shields.io/github/followers/Aryanp1605?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
+</a>
+
+<a href="https://github.com/Aryanp1605?tab=stars">
+  <img src="https://img.shields.io/github/stars/Aryanp1605?style=for-the-badge&logo=github&label=Stars" alt="Stars"/>
+</a>
+
+</div>
+
+---
+
+## 📚 What I'm Learning
+
+<div align="center">
+
+|          Area          | Current Goal                                       |
+| :--------------------: | :------------------------------------------------- |
+|   💻 **Programming**   | Strengthen my programming fundamentals             |
+| 🌐 **Web Development** | Build useful and interactive applications          |
+| 🧠 **Problem Solving** | Improve logical thinking and development skills    |
+|    🏆 **Hackathons**   | Learn to build quickly and collaborate effectively |
+|     🤝 **Teamwork**    | Learn from other developers and creators           |
+|     🚀 **Projects**    | Turn ideas into real, working products             |
+
+</div>
+
+---
+
+## 🚧 Featured Projects
+
+### Coming Soon... 👀
+
+I'm currently building my foundation before filling this section with projects I'm genuinely proud of.
+
+Instead of adding random or unfinished projects just to fill this space, I'd rather build something meaningful first.
+
+### 🔮 What's Coming
+
+* 🌐 Web applications
+* 🏆 Hackathon projects
+* 🧠 Problem-solving projects
+* 🤖 Technology experiments
+* 🛠️ Personal projects
+* 🤝 Collaborative projects
+* 🌟 Open-source contributions
+
+**This section will grow as I build.**
+
+---
+
+## 🗺️ My Goals
+
+```text
+2026
+│
+├── 🌱 Strengthen programming fundamentals
+│
+├── 🌐 Learn and build web applications
+│
+├── 🏆 Participate in hackathons
+│
+├── 🤝 Collaborate with other developers
+│
+├── 🚀 Build my first meaningful projects
+│
+└── 📈 Keep improving every day
+```
+
+---
+
+## 🌟 What You'll Find Here
+
+As my journey progresses, this profile will evolve with:
+
+```text
+📌 Projects
+📌 Hackathon Builds
+📌 Open Source Contributions
+📌 Experiments
+📌 Certifications & Achievements
+📌 Things I've Learned
+📌 Ideas Turned Into Code
+```
+
+### The goal?
+
+> **Less talking. More building. 💻**
+
+---
+
+## 🤝 Let's Build Something Together
+
+<div align="center">
+
+### Have an idea?
+
+### Working on a hackathon?
+
+### Want to learn together?
+
+**Let's connect! 🚀**
+
+<br>
+
+<a href="mailto:aryanp1605@gmail.com">
+  <img src="https://img.shields.io/badge/📧%20Email-aryanp1605%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://github.com/Aryanp1605">
+  <img src="https://img.shields.io/badge/🐙%20GitHub-Aryanp1605-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 💭 A Little Reminder
+
+### **"Every expert was once a beginner."**
+
+<br>
+
+🌱 **Learning**
+↓
+💻 **Building**
+↓
+❌ **Failing**
+↓
+📈 **Improving**
+↓
+🚀 **Repeating**
+
+<br>
+
+### Thanks for stopping by! 👋
+
+⭐ **Feel free to explore my repositories and follow along with my journey.**
+
+</div>
+```
